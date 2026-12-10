@@ -295,9 +295,25 @@ body {letter-spacing:0;}
 @media screen and (max-width:800px){.resume-topbar .mast-inner{flex-wrap:wrap;gap:8px}.resume-topbar .nav{gap:4px 15px}.resume-topbar .nav :is(a,button){font-size:12px}}
 @media print{.resume-topbar{display:none!important}}
 </style>
-<style id="portfolio-touch-highlight-fix">/* Remove browser-only rectangular tap flashes without hiding the authored Pressed or :focus-visible states. */@media (hover:none) and (pointer:coarse){a,button,summary,input,select,textarea,[role="button"],[role="switch"],[role="tab"]{-webkit-tap-highlight-color:transparent}}</style></head>
+<style id="portfolio-touch-highlight-fix">/* Remove browser-only rectangular tap flashes without hiding the authored Pressed or :focus-visible states. */@media (hover:none) and (pointer:coarse){a,button,summary,input,select,textarea,[role="button"],[role="switch"],[role="tab"]{-webkit-tap-highlight-color:transparent}}</style><style id="portfolio-shared-nav-and-cursor-v50">
+/* Portfolio shared section navigation V4.9.7 / typography only; preserve sticky anchor geometry. */
+.portfolio-section-nav{display:flex;align-items:center;gap:clamp(13px,2.35vw,34px);flex-wrap:wrap;min-width:0;max-width:100%}
+.portfolio-section-nav a{font-family:var(--portfolio-cn-font,"Noto Sans SC","PingFang SC",sans-serif)!important;font-size:13px!important;font-weight:400!important;line-height:1.5!important;letter-spacing:0!important;color:var(--muted,#605d56)!important;white-space:nowrap;text-decoration:none!important;padding:0!important}
+.portfolio-section-nav a:is(:hover,.is-active){text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:6px!important}
+.portfolio-section-nav a:focus-visible{outline:2px solid #85837d;outline-offset:4px;border-radius:2px}
+@media(max-width:760px){.portfolio-section-nav{overflow-x:auto;overscroll-behavior-x:contain;flex-wrap:nowrap!important;scrollbar-width:none;max-width:100%;-webkit-overflow-scrolling:touch}.portfolio-section-nav::-webkit-scrollbar{display:none}}
+
+/* Original photographic hand pointer assets, fine pointer only. */
+@media (hover:hover) and (pointer:fine){
+body{cursor:url("../assets/cursors/hand-default.png") 17 3, auto}
+a,button,[role="button"],summary,[role="tab"],.hero-chip{cursor:url("../assets/cursors/hand-hover.png") 32 9, pointer}
+a:active,button:active,[role="button"]:active,.hero-chip:active,.ball-chip.is-dragging,.laptop-chip.is-held{cursor:url("../assets/cursors/hand-pressed.png") 32 18, grabbing!important}
+}
+</style><link rel="stylesheet" href="../assets/css/portfolio-cartoon-cursor.css">
+<script defer src="../assets/js/portfolio-cartoon-cursor.js"></script>
+</head>
 <body>
-<header class="resume-topbar" aria-label="简历导航"><div class="mast-inner"><a class="signature" href="../index.html">← 返回首页</a><nav class="nav" aria-label="简历章节"><a href="#resume-expertise">核心能力</a><a href="#resume-experience">工作经历</a><a href="#resume-education">教育背景</a><a href="#selected-work">代表项目</a><button type="button" onclick="window.print()">打印 / 导出 PDF</button></nav></div></header>
+<header class="resume-topbar" aria-label="简历导航"><div class="mast-inner"><a class="signature" href="../index.html">← 返回首页</a><nav class="nav portfolio-section-nav" aria-label="简历章节"><a href="#resume-expertise">核心能力</a><a href="#resume-experience">工作经历</a><a href="#resume-education">教育背景</a><a href="#selected-work">代表项目</a><button type="button" onclick="window.print()">打印 / 导出 PDF</button></nav></div></header>
 <main>
 <article class="page"><header class="mast"><span>ZHANG XIUQING / RESUME</span><a class="portfolio-link" href="https://zhangxiuqingshirley-dev.github.io/design-portfolio/">个人作品集 ↗</a><span>2026 · PROFILE</span></header><div class="hero"><div><h1 class="name">张秀清</h1><div class="latin">ZHANG XIUQING</div><h2>系统体验与动效设计专家</h2><div class="en">System Experience &amp; Motion Design Specialist</div></div><div class="contact"><a href="tel:18301047633">183 0104 7633</a><br/><a href="mailto:574869772@qq.com">574869772@qq.com</a></div></div>
 <p class="lead">以动效设计为专业核心，具备系统交互架构、设计系统建设及工程化落地能力的复合型设计专家。</p><p class="intro">10 年以上互联网与智能汽车设计经验，曾任理想汽车动效设计负责人。擅长识别复杂业务中的共性体验问题，将设计意图转化为系统交互规则、公共组件及 Framework 基础能力，并通过跨专业协作推动工程化落地。</p>
@@ -391,5 +407,18 @@ body {letter-spacing:0;}
 </div>
 </article>
 </main>
-<script id="portfolio-sticky-nav-offset">(()=>{const header=document.querySelector('body > header.resume-topbar');if(!header)return;const update=()=>document.documentElement.style.setProperty('--portfolio-nav-height',Math.ceil(header.getBoundingClientRect().height)+'px');update();if(typeof ResizeObserver!=='undefined')new ResizeObserver(update).observe(header);window.addEventListener('resize',update,{passive:true});})();</script></body>
+<script id="portfolio-sticky-nav-offset">(()=>{const header=document.querySelector('body > header.resume-topbar');if(!header)return;const update=()=>document.documentElement.style.setProperty('--portfolio-nav-height',Math.ceil(header.getBoundingClientRect().height)+'px');update();if(typeof ResizeObserver!=='undefined')new ResizeObserver(update).observe(header);window.addEventListener('resize',update,{passive:true});})();</script>
+<script id="portfolio-section-nav-active-v50">(()=>{'use strict';
+const nav=document.querySelector('nav.portfolio-section-nav');if(!nav)return;
+const links=[...nav.querySelectorAll('a[href^="#"]')].filter(a=>document.getElementById(decodeURIComponent(a.hash.slice(1))));
+const header=nav.closest('header');let holdUntil=0,scheduled=false;
+function mark(link){for(const a of links){const active=a===link;a.classList.toggle('is-active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}}
+function scrollSync(){scheduled=false;if(performance.now()<holdUntil)return;const threshold=(header?.getBoundingClientRect().bottom||0)+24;let best=null,bestDiff=Infinity;for(const a of links){const node=document.getElementById(decodeURIComponent(a.hash.slice(1)));const top=node?.getBoundingClientRect().top;if(top===undefined)continue;const diff=Math.abs(top-threshold);if(top<threshold+innerHeight*.22&&diff<bestDiff){best=a;bestDiff=diff}}if(scrollY<110&&!location.hash)best=null;mark(best)}
+function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(scrollSync)}}
+links.forEach(a=>a.addEventListener('click',()=>{mark(a);holdUntil=performance.now()+900;setTimeout(schedule,920)}));
+addEventListener('hashchange',()=>{holdUntil=performance.now()+350;const a=links.find(x=>x.hash===location.hash);if(a)mark(a);setTimeout(schedule,380)});
+addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});
+if(location.hash){const a=links.find(x=>x.hash===location.hash);if(a)mark(a)}else schedule();
+})();</script>
+</body>
 </html>

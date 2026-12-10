@@ -1,0 +1,427 @@
+{
+  "build_date": "2026-12-10",
+  "status": "RESOURCE_INTEGRATED__OWNER_ACCEPTANCE_PENDING",
+  "source_archive": "design-portfolio-NOVIDEO.zip",
+  "files_count": 57,
+  "manifest_file_excluded_from_self_hash_index": true,
+  "modified_from_base": [
+    "assets/css/portfolio-cartoon-cursor.css",
+    "assets/cursors/hand-default-hd.webp",
+    "assets/cursors/hand-default.png",
+    "assets/cursors/hand-default.webp",
+    "assets/cursors/hand-grab-large.png",
+    "assets/cursors/hand-grab-large.webp",
+    "assets/cursors/hand-grab.png",
+    "assets/cursors/hand-grab.webp",
+    "assets/cursors/hand-hover-hd.webp",
+    "assets/cursors/hand-hover.png",
+    "assets/cursors/hand-hover.webp",
+    "assets/cursors/hand-pressed-hd.webp",
+    "assets/cursors/hand-pressed.png",
+    "assets/cursors/hand-pressed.webp",
+    "assets/js/portfolio-cartoon-cursor.js",
+    "design-system/index.html",
+    "index.html",
+    "resume/Resume.pdf",
+    "resume/index.html",
+    "system-motion/index.html",
+    "visual-effects/index.html"
+  ],
+  "files": [
+    {
+      "path": "README.txt",
+      "size": 394,
+      "sha256": "8c4d797f6e72a708113491ecb8d2eb96597e48a0643be2b4ab30ffe1c7308aa1",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "assets/css/portfolio-cartoon-cursor.css",
+      "size": 2389,
+      "sha256": "d2d14b632b9af3165b57c9d738c83167ede7aa7b850b0566956d581fd8a3aa6a",
+      "source": "V5.5 公共光标 CSS/JS + 高清 WebP"
+    },
+    {
+      "path": "assets/css/portfolio-typography.css",
+      "size": 1195,
+      "sha256": "0faaadbb958504dd99c4bfd9b56f779d0b82fbccad80c0f662c81d374d522c5f",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "assets/cursors/hand-default-hd.webp",
+      "size": 14018,
+      "sha256": "663bec23306539983923a9efb2f4b68d03ccb80ec6160620d8c9fe722f232516",
+      "source": "V5.5 公共光标 CSS/JS + 高清 WebP"
+    },
+    {
+      "path": "assets/cursors/hand-default.png",
+      "size": 3850,
+      "sha256": "912aa048585f370d8abdab8e53590399911673402ae279c84b4ef253a72b095a",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-default.webp",
+      "size": 3066,
+      "sha256": "e04ce6f7cc14007ca681f7eba879546d3e44139e651ae27e6c6a9c43e750c05a",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-grab-large.png",
+      "size": 30380,
+      "sha256": "f7d66bf9b4a05ee43e1fa46fafb94294a42ad953180cc536246be5dd0048a2c7",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-grab-large.webp",
+      "size": 22546,
+      "sha256": "46b5dfe29ad856c8e408abd8d8172800b16f9594fee903ccf767b7c72ed05036",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-grab.png",
+      "size": 15519,
+      "sha256": "9005858ca26fc8ec4b708b5eadfe81d2a7ec7d0053ad84a191ce00acf0b4c1f5",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-grab.webp",
+      "size": 10990,
+      "sha256": "10528bf80c36dd0e501075c42563659fa1fe46ce999178521b0f43495ce9fab2",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-hover-hd.webp",
+      "size": 21462,
+      "sha256": "9abad3cc18360dcb51fdf7cfc9b518dd6c5aac8616127bcfef22af2cbf2a2580",
+      "source": "V5.5 公共光标 CSS/JS + 高清 WebP"
+    },
+    {
+      "path": "assets/cursors/hand-hover.png",
+      "size": 5711,
+      "sha256": "6705fe8b692f308a87aaae149c39adc8d43c97a18c14625a5c50a745a925af1f",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-hover.webp",
+      "size": 5082,
+      "sha256": "e1266ebe58158e17d8716f85f871824bb4aceab15ebad026dfcb151a80ba38d4",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-pressed-hd.webp",
+      "size": 19342,
+      "sha256": "7acca9b0283d352180d4f5e7b3e812a671ea24784e4dee65a52465afa3956575",
+      "source": "V5.5 公共光标 CSS/JS + 高清 WebP"
+    },
+    {
+      "path": "assets/cursors/hand-pressed.png",
+      "size": 5146,
+      "sha256": "e8bed35c7d12a21e2273dff6085fe18fc6ce986b64d1699496d0a49c041e1c67",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/cursors/hand-pressed.webp",
+      "size": 3896,
+      "sha256": "3bda4124511c944332ba88f5a05da59f1db8cb4f66d8845cef8275d5bf6b69c9",
+      "source": "V5.2 卡通手势素材（五组 PNG/WebP）"
+    },
+    {
+      "path": "assets/hero-portrait.webp",
+      "size": 201870,
+      "sha256": "f3a4bd4ba007138b177485a9e382b3737385a20bea789cc571213fda72743b90",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "assets/js/portfolio-cartoon-cursor.js",
+      "size": 4145,
+      "sha256": "75f84015cabd1a3a96fdea147937fe942f16cc79452daf61e778a112e4d70ab8",
+      "source": "V5.5 公共光标 CSS/JS + 高清 WebP"
+    },
+    {
+      "path": "design-system/Media/chapters/000.jpg",
+      "size": 21930,
+      "sha256": "baea2fcbf0bf3fc9db4db58911c1a707974f29078e8a733a5a4fcc01bfce4789",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/030.jpg",
+      "size": 17604,
+      "sha256": "67c02cce087d5fb81e5ca8ca921589e8cf6f73072b0af2d86b7d56a91e1ebde3",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/060.jpg",
+      "size": 21278,
+      "sha256": "16b2a07a2ac5d53f14e3b148b60b840f13c07a1383b2adcc2c8b46d40802ad3f",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/110.jpg",
+      "size": 14406,
+      "sha256": "a3c0772c3efafd3830d7b31d246e8fe4c638eb71669c2bde3c22978e386d5c39",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/120.jpg",
+      "size": 19879,
+      "sha256": "cd0e3fbb2ca8aac8e0d6c9949653b45c28ad247fbbb4654612bc5e71b95fdff8",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/150.jpg",
+      "size": 21128,
+      "sha256": "f86ea25b7b4af47c7828edebea4aad77abe3a4c8f53c300d5d14c9ac7dccaa97",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/180.jpg",
+      "size": 22055,
+      "sha256": "42fd639d9b920cbf49806f01b0750db0d22c66e59e7c4d655104885a2bb455a6",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/210.jpg",
+      "size": 26283,
+      "sha256": "b8718eefa9477b05c31c4c76cd7f1eed01efa270d70a3ba86efe0f9d49854bba",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/280.jpg",
+      "size": 23396,
+      "sha256": "4eca6dfc2523467d7786b4d2fee851ee993cb3b23df795971985edbc51c8d2ba",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/310.jpg",
+      "size": 23527,
+      "sha256": "7e8c8e46a8cb2767c80c877812610e748327c429270349bbcb0c19aea8eaaf49",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/340.jpg",
+      "size": 22702,
+      "sha256": "ed4ba7547eba3cf50885f070573dac826bc8275b5b6b29269eabe0870372a13e",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/380.jpg",
+      "size": 17459,
+      "sha256": "3f090cffb32bdfcc1818cef1396260eca9aba4760b94ccd53a9cebff7a19974a",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/Media/chapters/440.jpg",
+      "size": 11453,
+      "sha256": "775ae28e9ce9ebad962a6d70667759704b927c28b86fb8633812b60dcd19c0ff",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "design-system/index.html",
+      "size": 134680,
+      "sha256": "6be28532935ed652f5b6addb4f51a199a8750126dae70e8e64ce37cfe1d94f84",
+      "source": "V5.3 四个详情页：全局导航 + 材质阶段二 + 公共光标接入"
+    },
+    {
+      "path": "index.html",
+      "size": 514687,
+      "sha256": "773014c317d5fd349bb3bcdcec68b51a9071446de49d9870bd8b79b5451b8bcb",
+      "source": "V5.6 首页：手势／头像／电脑／小球重生与弹跳相位"
+    },
+    {
+      "path": "patches/detail-typography.css",
+      "size": 564,
+      "sha256": "f72c2c059edd946adab50e20b42add391da682ef44df4eaa2bb1637a626c61a5",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "patches/home-weights.css",
+      "size": 293,
+      "sha256": "73a9859e9755106ae42348ab747d57c044cc1afed74b6621a55dcd6e9fa4ec26",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "resume/Resume.pdf",
+      "size": 205743,
+      "sha256": "13bc5b97e4fcc8514c5926e4501b45f403784f9a97e4eeae7ef284d1d7685d38",
+      "source": "已修复有效 PDF（三页 A4）"
+    },
+    {
+      "path": "resume/index.html",
+      "size": 29799,
+      "sha256": "6684b7d994343e44805e2821dfddcb6aa9ca37c215e773547032302180318e0b",
+      "source": "V5.3 四个详情页：全局导航 + 材质阶段二 + 公共光标接入"
+    },
+    {
+      "path": "system-motion/Media/air-list.jpg",
+      "size": 2520,
+      "sha256": "3495125c9f648bb58e0cfca119cad995759a399978ceaf3de8ce4f08010699ef",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/air-player.jpg",
+      "size": 7330,
+      "sha256": "8df6268aa01a16c23f18b33716012e96ae4fe99bcd2cdad20ca0f843214e9d15",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/air-rear.jpg",
+      "size": 3875,
+      "sha256": "91228835115ab9631be489f2867c26ce58c4b19030da2b298de9fcdeb62fa704",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/air-rotation.jpg",
+      "size": 4648,
+      "sha256": "d091bf74125c972457be1e49e88056853cf717b37aa6b179814416154c61b9d3",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/air-scale.jpg",
+      "size": 4057,
+      "sha256": "86463c4e2efc3c23634c16d8332d0d4c0c3f3058aeb5e4921252388b2b575513",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/air-translation.jpg",
+      "size": 4243,
+      "sha256": "494c4cb9166420b99160b814fdce73581d84fdd47a2af496308535935cec7da0",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/app-transition.jpg",
+      "size": 11731,
+      "sha256": "367da0d8842d9bc98d16c09c9960eedb479ddc0a0898efacbf0aab6678e65451",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/climate-particles.jpg",
+      "size": 30004,
+      "sha256": "4f50375ec2fab0f7a93966cc05d558238938321ab4ed5020d32567bce7566fa7",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/climate-transition.jpg",
+      "size": 10972,
+      "sha256": "501f10cc967c0f4661de37573de9970108c24b28fa19d688ccb3a0126c409642",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/desktop-transition.jpg",
+      "size": 6765,
+      "sha256": "6616f729bf52a871939b36bb4131923bcab1b862a67bb8b46dfe1ed142654260",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/player.jpg",
+      "size": 17406,
+      "sha256": "c724744f56c27aebb5ec9e413085b04c34cacff9d6574b513378ecf42156fa20",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/showreel.jpg",
+      "size": 9815,
+      "sha256": "8e6be78ba265eb1f7ce7ac5841afef688818c98c3008d045938fe2ae594b2380",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/slider.jpg",
+      "size": 6360,
+      "sha256": "9e351752a3e26a6d41f97365b233a5563be0a49b8192eb0e7255a8402f34050d",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/Media/volume-cn.jpg",
+      "size": 4355,
+      "sha256": "3a24eb847fca9ccca3a6013108af0332b4267af7abe42cc4d3b10525442051b7",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/README.md",
+      "size": 77,
+      "sha256": "52b18ee104c379ce27de6f0028b082b8822415c8b19ba3a2fe68a641ee0f67ae",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "system-motion/index.html",
+      "size": 98051,
+      "sha256": "e12fe9b5b32be3f0806f86f6f64b6322532ba5f838631c1fdb5a69975607a1cb",
+      "source": "V5.3 四个详情页：全局导航 + 材质阶段二 + 公共光标接入"
+    },
+    {
+      "path": "visual-effects/cover.webp",
+      "size": 72022,
+      "sha256": "50891a71212ffa897ab85d4d179760eee6d5bd3081d053561f6287a0811d7f52",
+      "source": "源工程无视频副本（2026-12-10 用户上传）"
+    },
+    {
+      "path": "visual-effects/index.html",
+      "size": 344886,
+      "sha256": "eac385e33c84968363a7e8d9b83e5ea7ca0c5bbed6b6b2118afa78b1bbcbecbb",
+      "source": "V5.3 四个详情页：全局导航 + 材质阶段二 + 公共光标接入"
+    },
+    {
+      "path": "部署说明-请先阅读.txt",
+      "size": 2289,
+      "sha256": "af0c40f897cb0ff49b2d0b9dc3ea708aaab4c1af3e36f83f18bb4fdd38b41f2e",
+      "source": "本轮整合说明"
+    }
+  ],
+  "html_checks": {
+    "index.html": {
+      "size": 514687,
+      "inline_js_checked": 7,
+      "js_errors": [],
+      "cursor_both_resources": true,
+      "old_resume_home_link": false,
+      "id_count": 46
+    },
+    "resume/index.html": {
+      "size": 29799,
+      "inline_js_checked": 2,
+      "js_errors": [],
+      "cursor_both_resources": true,
+      "old_resume_home_link": false,
+      "id_count": 13
+    },
+    "system-motion/index.html": {
+      "size": 98051,
+      "inline_js_checked": 9,
+      "js_errors": [],
+      "cursor_both_resources": true,
+      "old_resume_home_link": false,
+      "id_count": 93
+    },
+    "design-system/index.html": {
+      "size": 134680,
+      "inline_js_checked": 6,
+      "js_errors": [],
+      "cursor_both_resources": true,
+      "old_resume_home_link": false,
+      "id_count": 46
+    },
+    "visual-effects/index.html": {
+      "size": 344886,
+      "inline_js_checked": 7,
+      "js_errors": [],
+      "cursor_both_resources": true,
+      "old_resume_home_link": false,
+      "id_count": 84
+    }
+  },
+  "pdf": {
+    "valid_pdf": true,
+    "pages": 3,
+    "text_characters": 2710
+  },
+  "remaining_local_assets_not_in_package": [
+    "design-system/index.html: design-system/Media/system-review.mp4"
+  ],
+  "known_local_directories_not_in_original_upload": [
+    "gallery/",
+    "window-architecture/"
+  ],
+  "video_excluded": true,
+  "limitations": [
+    "No actual user Mac/browser/phone production acceptance in this turn",
+    "Merge into existing folder; do not delete missing assets or directories"
+  ]
+}

@@ -1,0 +1,27 @@
+/* Shared high-resolution cartoon cursor, UI only; keyboard focus and touch unaffected. */
+@media (hover:hover) and (pointer:fine) {
+  html.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer,
+  html.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer body,
+  html.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer body *,
+  html.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer body *::before,
+  html.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer body *::after {
+    cursor: none !important;
+  }
+  /* Text selection is the sole intentional native cursor exception.
+     Range sliders, selects, toggles, buttons and their descendants use the hand overlay. */
+  html.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer body :is(textarea,[contenteditable=""],[contenteditable="true"],[contenteditable="plaintext-only"],input:not([type]),input[type="text"],input[type="search"],input[type="email"],input[type="url"],input[type="tel"],input[type="password"],input[type="number"]),
+  html.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer.portfolio-custom-pointer body :is(textarea,[contenteditable=""],[contenteditable="true"],[contenteditable="plaintext-only"],input:not([type]),input[type="text"],input[type="search"],input[type="email"],input[type="url"],input[type="tel"],input[type="password"],input[type="number"]) * {
+    cursor: text !important;
+  }
+}
+.portfolio-virtual-cursor {
+  position: fixed; left: 0; top: 0; width: 56px; height: 56px;
+  pointer-events: none !important; z-index: 2147483647;
+  opacity: 0; visibility: hidden; contain: layout style;
+  transform: translate3d(-200px,-200px,0);
+  transition: opacity .06s linear; will-change: transform;
+}
+.portfolio-virtual-cursor.is-visible { opacity: 1; visibility: visible; }
+.portfolio-virtual-cursor img {display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;}
+html.is-grabbing-portfolio .portfolio-virtual-cursor {opacity:0!important;visibility:hidden!important;}
+@media (hover:none), (pointer:coarse) { .portfolio-virtual-cursor {display:none!important;} }

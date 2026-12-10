@@ -295,7 +295,7 @@ body {letter-spacing:0;}
 @media screen and (max-width:800px){.resume-topbar .mast-inner{flex-wrap:wrap;gap:8px}.resume-topbar .nav{gap:4px 15px}.resume-topbar .nav :is(a,button){font-size:12px}}
 @media print{.resume-topbar{display:none!important}}
 </style>
-</head>
+<style id="portfolio-touch-highlight-fix">/* Remove browser-only rectangular tap flashes without hiding the authored Pressed or :focus-visible states. */@media (hover:none) and (pointer:coarse){a,button,summary,input,select,textarea,[role="button"],[role="switch"],[role="tab"]{-webkit-tap-highlight-color:transparent}}</style></head>
 <body>
 <header class="resume-topbar" aria-label="简历导航"><div class="mast-inner"><a class="signature" href="../index.html">← 返回首页</a><nav class="nav" aria-label="简历章节"><a href="#resume-expertise">核心能力</a><a href="#resume-experience">工作经历</a><a href="#resume-education">教育背景</a><a href="#selected-work">代表项目</a><button type="button" onclick="window.print()">打印 / 导出 PDF</button></nav></div></header>
 <main>

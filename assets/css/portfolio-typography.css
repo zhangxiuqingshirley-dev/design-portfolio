@@ -1,0 +1,7 @@
+/* Portfolio typography V4.9.2 — shared, owner-supplied font; no token migration. */
+@font-face{font-family:"Noto Sans SC Portfolio";src:url("../fonts/NotoSansSC-VariableFont_wght.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans SC Chinese";src:url("../fonts/NotoSansSC-VariableFont_wght.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+2E80-2FFF,U+3000-303F,U+3100-31FF,U+3200-33FF,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF,U+FE30-FE4F,U+FF00-FFEF,U+20000-323AF}
+:root{--portfolio-cn-font:"Noto Sans SC Portfolio","Noto Sans SC","Noto Sans CJK SC","PingFang SC",system-ui,sans-serif;--portfolio-cn-glyphs:"Noto Sans SC Chinese"}
+html[lang^="zh"] body{font-family:var(--portfolio-cn-font)}
+html[lang^="zh"] :where(button,input,select,textarea){font-family:inherit}
+html[lang^="zh"] :where(.mono,code,kbd,pre,samp,.kicker,.folio,.tag,.diagram-cap,.chapter-label,.rules caption,.touch-label,#touchDemo .as-label,#touchDemo output,.v13-four small,.stats dd:first-child,#mp05 output,#mp05 .mp-metrics strong){font-family:var(--portfolio-cn-glyphs),"IBM Plex Mono",ui-monospace,monospace}

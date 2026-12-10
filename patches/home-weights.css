@@ -1,0 +1,6 @@
+/* V4.9.2: lighter homepage hierarchy only. */
+.hero-editorial .hero-title{font-weight:300}
+.signature{font-weight:500}
+.section-head h2{font-weight:500}
+.card h3,.resource-copy h3,.pending span{font-weight:450}
+.hero-editorial .hero-experience,.pill,.card p,.resource-copy p{font-weight:400}

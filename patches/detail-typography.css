@@ -1,0 +1,5 @@
+/* V4.9.2: presentation typography; existing sizes, weights and interactions unchanged. */
+:root{--sans:var(--portfolio-cn-font);--mono:var(--portfolio-cn-glyphs),"IBM Plex Mono","SFMono-Regular",Consolas,monospace}
+html[lang^="zh"] body{font-family:var(--portfolio-cn-font)}
+html[lang^="zh"] svg[font-family],html[lang^="zh"] svg text[font-family],html[lang^="zh"] svg g[font-family],html[lang^="zh"] svg tspan[font-family]{font-family:var(--portfolio-cn-glyphs),Inter,system-ui,sans-serif}
+html[lang^="zh"] .chapter-label b{font-family:var(--portfolio-cn-font)}

@@ -1,0 +1,14 @@
+{
+  "DEPLOY-README.txt": {
+    "bytes": 1202,
+    "sha256": "85eecb88e155ec1a4f9a5d6b7d8cc2616a99d39b6344c068024d4c2f4cfcdf75"
+  },
+  "index.html": {
+    "bytes": 518526,
+    "sha256": "f4b9897911cad259e754a36d07a09d139421f05fca679e97fea5ece17e34d45f"
+  },
+  "window-architecture/index.html": {
+    "bytes": 3164150,
+    "sha256": "a9ba43c2edd63e82d766b7a66a6d0abba240024a5d314262932cf466b04ea7f4"
+  }
+}
